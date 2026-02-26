@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Kalkulator Sederhana</string>
+    <string name="title">MASUKKAN DUA ANGKA</string>
+    <string name="hint_angka_pertama">Masukkan angka pertama</string>
+    <string name="hint_angka_kedua">Masukkan angka kedua</string>
+    <string name="tambah">+</string>
+    <string name="kurang">-</string>
+    <string name="kali">×</string>
+    <string name="bagi">÷</string>
+    <string name="bersihkan">BERSIHKAN</string>
+    <string name="hasil">HASIL</string>
+</resources>

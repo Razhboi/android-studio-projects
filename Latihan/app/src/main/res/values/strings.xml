@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Latihan</string>
+    <string name="to">Kepada</string>
+    <string name="subject">Subjek</string>
+    <string name="message">Pesan</string>
+    <string name="send">Kirim</string>
+    <string name="email">Email</string>
+</resources>

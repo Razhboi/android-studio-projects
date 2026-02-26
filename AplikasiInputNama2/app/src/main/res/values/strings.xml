@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NamaAplikasi</string>
+    <string name="lbl_Nama">Masukkan Nama:</string>
+    <string name="hint_nama">Masukkan Nama Anda</string>
+    <string name="Btn_Tampil_Nama">Input Nama</string>
+    <string name="Btn_Daftar_Nama">Daftar Nama</string>
+    <string name="label_output">Nama Anda Akan Muncul di Sini</string>
+</resources>
